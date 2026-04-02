@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+.venv/
+venv/
+.env
+.env.*
+
+secrets/
+*.pem
+*.key
+*.secret
+
+output_*.txt

@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+fontTools
+brotli
+Pillow
+pytesseract
+playwright
